@@ -45,3 +45,9 @@ Copyright 2013 Signal Messenger, LLC
 Licensed under the GNU AGPLv3: https://www.gnu.org/licenses/agpl-3.0.html
 
 [community forum]: https://community.signalusers.org
+
+
+Self-hosting (this fork)
+------------------------
+
+See [SELF_HOSTING.md](SELF_HOSTING.md) for the full phone-only plan: what a live server needs (domain/TLS, DynamoDB, FoundationDB, Redis, S3/GCS storage, registration/SMS service, FCM/APN push, TURN), rough costs, and where the Molly Android and Signal Desktop clients must change to use a private server. Test dependencies are in deploy/docker-compose.yml, placeholder settings in deploy/.env.example, and a manual build check is in .github/workflows/build-check.yml. This server has no app UI/design; the UI is in the client apps. Original Signal credit and the AGPL-3.0 license remain unchanged, and no secrets belong in this repository.
